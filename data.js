@@ -1,7 +1,7 @@
 // Публичные данные. Только умершие люди и открытые источники.
 // Живые и люди с неизвестным статусом: hidden:true, без имён, дат и мест.
 window.TREE_DATA = {
-  updated: "2026-12-31T20:50+01:00",
+  updated: "2027-01-01T17:43+01:00",
   people: {
     root:{hidden:true, branch:"r", parents:["andrey","m"]},
     m:{hidden:true, branch:"a", parents:["mf","mm"]},
